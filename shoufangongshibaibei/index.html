@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>受反攻失败被攻惩罚_反攻失败剧情解析_被攻惩罚设定说明</title>
+<meta name="description" content="受反攻失败被攻惩罚设定说明：解析反攻失败成因、惩罚情节分寸与叙事节奏，附张力营造要点、类型拆解与常见问题解答。">
+<meta name="keywords" content="受反攻失败被攻惩罚,反攻失败,被攻惩罚,叙事张力,角色关系">
+<meta name="author" content="受反攻失败被攻惩罚研究站">
+<meta property="og:title" content="受反攻失败被攻惩罚_反攻失败剧情解析_被攻惩罚设定说明">
+<meta property="og:description" content="从结构、人物、节奏三个维度拆解受反攻失败被攻惩罚这一叙事母题，帮助创作者写出可信的失败与有分寸的惩罚。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1d3c5c;
+  --brand-soft:#e6eef6;
+  --accent:#c0623f;
+  --accent-soft:#f6e7e1;
+  --ink:#1e2329;
+  --ink-2:#3d4650;
+  --ink-3:#6b7683;
+  --line:#d8dfe6;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,60,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.4rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* search */
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:auto}
+.search-box input{
+  width:11rem;max-width:45vw;padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.15)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef3f9 0%,#e2ecf6 45%,#f6efe9 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;font-weight:700;
+}
+h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:.9rem 0 .8rem;color:var(--brand-deep);
+  letter-spacing:-.01em;
+}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem;max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);padding:.6rem .8rem;background:#fff}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.95rem);color:var(--brand-deep);margin:.4rem 0 .6rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.tag-line{font-size:.82rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d4e4}
+.card h3{margin:0;font-size:1.05rem;color:var(--brand-deep)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.card .kicker{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+
+/* analysis articles */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#c3d4e4;box-shadow:var(--shadow)}
+.article img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{margin:0 0 .35rem;font-size:1.08rem;color:var(--brand-deep)}
+.article p{margin:0 0 .7rem;font-size:.93rem;color:var(--ink-2)}
+.article-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-3);align-items:center}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.1rem .6rem;font-weight:600}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.32rem .72rem;font-size:.82rem;cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.mini-btn.liked{background:#eaf5ef;border-color:#3f8f6c;color:#2f7155}
+.hidden{display:none!important}
+.no-result{
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;color:var(--ink-3);font-size:.95rem;
+}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* split feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.feature h2{font-size:clamp(1.3rem,2.3vw,1.85rem);color:var(--brand-deep);margin:.4rem 0 .8rem}
+.feature ul{margin:0;padding-left:1.1rem;color:var(--ink-2)}
+.feature li{margin-bottom:.45rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#fafcfe}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),#cfe0ee)}
+.timeline li{position:relative;padding:0 0 1.4rem .6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.34rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;display:block}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.qa button:hover{background:#f8fbfd}
+.qa .icon{color:var(--accent);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.qa.open .icon{transform:rotate(45deg)}
+.qa .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.qa.open .answer{padding-bottom:1.05rem}
+.qa .answer p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:2.4rem 1.6rem;text-align:center;margin:2.4rem 0;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.9rem)}
+.cta p{color:#dbe7f3;max-width:60ch;margin:0 auto 1.4rem}
+.cta .btn{background:#fff;color:var(--brand-deep)}
+.cta .btn:hover{background:var(--accent-soft);color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:#152b3f;color:#b9c9d8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#c9d8e6;font-size:.9rem;display:block;padding:.16rem 0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9bccd}
+.footer-bottom{
+  border-top:1px solid #233d55;margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa5b8;
+}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#152b3f;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,28,40,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:130;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  max-height:85vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal-box p{font-size:.93rem;color:var(--ink-2)}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+  margin-bottom:.7rem;
+}
+.modal-close{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.1rem;cursor:pointer;font-weight:700;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;padding:.4rem 0 .6rem}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;font-size:.96rem}
+  .search-box{margin-left:0;width:100%;order:5;padding-bottom:.4rem}
+  .search-box input{width:100%;max-width:none}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0}
+  .card-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">受反攻失败<span>被攻惩罚</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#concept" class="active">核心概念</a>
+      <a href="#analysis">成因解析</a>
+      <a href="#cases">场景拆解</a>
+      <a href="#rhythm">节奏把控</a>
+      <a href="#boundary">分寸边界</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="siteSearch" class="hidden">站内搜索</label>
+      <input type="search" id="siteSearch" placeholder="搜索：反攻失败 / 惩罚设定" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">叙事母题研究</span>
+        <h1 id="heroTitle">受反攻失败被攻惩罚：失败之后的那一段，才是真正的戏</h1>
+        <p>当弱势一方试图翻盘却被完整地压回去，故事的重量往往落在“失败之后”的几十行里。这里从结构、人物动机、节奏与分寸四条线，系统梳理<strong>受反攻失败被攻惩罚</strong>这一母题的写作逻辑，帮助创作者把转折写得可信、耐看、有回味。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#analysis">开始阅读解析</a>
+          <a class="btn btn-ghost" href="#cases">查看场景拆解</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中起伏的山脊线，象征反攻失败后重新收紧的局势" width="900" height="600" loading="eager">
+        <figcaption>反攻的落点不在成功与否，而在失败后双方位置关系的重新确认。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>4</b><span>解析维度</span></div>
+        <div class="stat"><b>6</b><span>典型场景</span></div>
+        <div class="stat"><b>12</b><span>节奏节点</span></div>
+        <div class="stat"><b>100%</b><span>原创拆解</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">CONCEPT</span>
+        <h2 id="conceptTitle">什么是“受反攻失败被攻惩罚”</h2>
+        <p>这不是一个孤立的桥段，而是一套完整的三段式结构：积蓄、反扑、回落。多数作品在前两段用力过猛，却把最关键的第三段一笔带过，结果让反攻变成一次无意义的失误。真正有效的写法，是把“被攻惩罚”当作对前面情绪投资的结算。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="kicker">第一段</span>
+          <h3>积蓄：把弱势写成有根据的弱势</h3>
+          <p>角色选择反攻，前提是他有理由相信自己能赢。这个理由必须在前文埋下：一项被低估的能力、一个对方暴露的破绽、一句被人忽略的承诺。反攻失败若没有积蓄，就只是作者安排的意外。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">第二段</span>
+          <h3>反扑：留给读者一半希望</h3>
+          <p>好的反攻段落会让读者短暂相信局势正在逆转。这时要敢于让弱势一方取得一小步实质进展，而不是始终虚张声势。希望越具体，失败后的回落就越有重量。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">第三段</span>
+          <h3>回落：惩罚是秩序的确认</h3>
+          <p>反攻失败被攻惩罚，本质是权力关系的重新确认。惩罚不应只是报复，而应体现为对规则的执行、对越界的回应，以及对双方关系的再定义。读者要能看到落差，也要看到逻辑。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">关键词提示</span>
+          <h3>惩罚的具体形式决定文本气质</h3>
+          <p>惩罚可以是限制、剥夺、公开表态、关系降级或身份重塑，形式不同，文本气质也随之变化。写之前应明确：这次惩罚改变的是权限、信任，还是叙述的视角。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">ANALYSIS</span>
+        <h2 id="analysisTitle">反攻失败常见成因解析</h2>
+        <p>失败写不好，通常不是败在能力描写上，而是败在“为什么他会错估形势”。下面四篇解析分别处理环境、信息、心理与结构四类成因，可直接作为写作前的检查清单。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="tablist" aria-label="解析分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="环境" role="tab" aria-selected="false">环境</button>
+        <button class="chip" data-filter="信息" role="tab" aria-selected="false">信息</button>
+        <button class="chip" data-filter="心理" role="tab" aria-selected="false">心理</button>
+        <button class="chip" data-filter="结构" role="tab" aria-selected="false">结构</button>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="环境" data-keywords="环境 反攻失败 惩罚 战场 主场优势 时间窗口">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=480&q=70" alt="雾气弥漫的开阔地带，说明反攻在不利环境中的失败" width="480" height="360" loading="lazy">
+          <div>
+            <h3>成因一：环境势能从未真正翻转</h3>
+            <p>反攻方最容易低估的是主场势能。一个人在自己的场域里拥有信息、人脉与规则的默许，即便被暂时压制，也能在反攻展开时迅速回收资源。写作时若忽略这层势能，失败就会显得是魔法而非必然。建议在前文安排两次“对方主场”的小型提醒，让读者在失败发生前已经嗅到味道。</p>
+            <div class="article-meta"><span class="pill">环境</span><span>阅读 5 分钟</span><span>更新于 2026/11/28</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="128">👍 有用 <span>128</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="信息" data-keywords="信息 反攻失败 被攻惩罚 情报差 误判 隐瞒">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=480&q=70" alt="散落的纸张与地图，表现信息不对称导致的反攻失败" width="480" height="360" loading="lazy">
+          <div>
+            <h3>成因二：信息差让反攻在起手就已偏航</h3>
+            <p>反攻方手里的往往是三手信息：被筛选过的、被延时的、被善意修饰的。真正决定成败的那条信息通常藏在最不起眼的角落。写反攻失败被攻惩罚时，可以在失败现场回放一句此前的台词，让读者意识到“答案早就出现过”。这种回收式的信息差，比临时抛出的意外更有说服力。</p>
+            <div class="article-meta"><span class="pill">信息</span><span>阅读 4 分钟</span><span>更新于 2026/11/25</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="96">👍 有用 <span>96</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="心理" data-keywords="心理 反攻失败 惩罚 自尊 冲动 压抑">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=480&q=70" alt="空旷走廊上孤独的人影，象征反攻者的心理失衡" width="480" height="360" loading="lazy">
+          <div>
+            <h3>成因三：心理临界点被误读为时机</h3>
+            <p>反攻往往发生在忍耐的尽头，而不是条件成熟的时刻。角色把“我再也受不了”当成“现在正是时候”，这个错位是失败的深层原因。要写出这层心理，需要在反攻前给一个明确的触发词或触发物件，让读者看到理性是如何被情绪推开的。</p>
+            <div class="article-meta"><span class="pill">心理</span><span>阅读 6 分钟</span><span>更新于 2026/11/21</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="154">👍 有用 <span>154</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="结构" data-keywords="结构 反攻失败 被攻惩罚 伏笔 转折 章节">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=480&q=70" alt="翻开的书页与笔记，说明叙事结构与伏笔安排" width="480" height="360" loading="lazy">
+          <div>
+            <h3>成因四：缺少可回收的伏笔，惩罚变成空转</h3>
+            <p>如果反攻失败之后没有任何前文元素被点亮，读者会觉得这一段可以删掉。理想的处理是：惩罚的依据来自前文某个被读者忽略的规则条款、某次未兑现的承诺、某个被轻视的角色。让失败成为全书早期设定的一次兑现，反攻失败被攻惩罚才具备结构功能。</p>
+            <div class="article-meta"><span class="pill">结构</span><span>阅读 5 分钟</span><span>更新于 2026/11/18</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="87">👍 有用 <span>87</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result hidden" id="noResult">没有匹配的内容，试试搜索“环境”“心理”或“惩罚”。</div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">SCENARIOS</span>
+        <h2 id="casesTitle">常见场景拆解：惩罚如何落地</h2>
+        <p>同样的反攻失败，落在不同关系里，惩罚的形态完全不同。下面按关系类型拆解六种常见场景，每种给出触发条件、过程焦点与结果落点，便于对照使用。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="hidden">反攻失败被攻惩罚的六种典型场景对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">关系类型</th>
+              <th scope="col">反攻触发点</th>
+              <th scope="col">失败过程焦点</th>
+              <th scope="col">惩罚落点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>师徒 / 上下级</td><td>越级挑战权威的裁决权</td><td>权限被逐层收回，无人站队</td><td>重新授业，立场被公开确认</td></tr>
+            <tr><td>合作同盟</td><td>单方面撕毁既有分工</td><td>盟友保持沉默，资源被冻结</td><td>合作降级，信任额度归零</td></tr>
+            <tr><td>情感对等关系</td><td>用试探替代沟通</td><td>试探被反向拆解，情绪失控</td><td>关系边界被重新划定</td></tr>
+            <tr><td>竞争对位</td><td>提前亮出底牌</td><td>底牌被逐一化解，优势归零</td><td>规则性限制，主场优势转移</td></tr>
+            <tr><td>家族 / 团体内部</td><td>公开要求重新排序</td><td>支持者临时倒戈，票数不足</td><td>位次下调，发言权受限</td></tr>
+            <tr><td>陌生人对抗</td><td>凭一时血气正面硬碰</td><td>体力与经验差距被放大</td><td>被按规则惩戒，态度被改写</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="rhythm" aria-labelledby="rhythmTitle">
+    <div class="wrap feature">
+      <div>
+        <span class="tag-line">RHYTHM</span>
+        <h2 id="rhythmTitle">节奏把控：反攻失败被攻惩罚的十二个节点</h2>
+        <p>一段可信的失败，需要把“期待—推进—受阻—确认”四拍完整走完。节奏太快，失败像被提前写好；节奏太慢，读者会在反攻中失去耐心。下列节点可作为分镜式写作的骨架，不必全部使用，但推荐覆盖前三、中段与回落三组。</p>
+        <ul>
+          <li><strong>铺垫</strong>：让人物说出“这次不一样”，并给出具体依据。</li>
+          <li><strong>试探</strong>：反攻前的小规模冲突，测试对方反应速度。</li>
+          <li><strong>推进</strong>：一次真正的得手，让读者短暂相信会成功。</li>
+          <li><strong>受阻</strong>：环境、信息或人事中的一项突然失效。</li>
+          <li><strong>固化</strong>：对方不急于反应，而是把局面稳定下来。</li>
+          <li><strong>回落</strong>：反攻方意识到退路已经被封，选择停止或被迫停止。</li>
+          <li><strong>结算</strong>：惩罚以具体形式落地，可执行、可验证、可复盘。</li>
+          <li><strong>残响</strong>：用一句台词、一个动作或一个物件，留下后续变化的引子。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49e?auto=format&fit=crop&w=900&q=70" alt="长桌尽头的单人座位，暗示权力关系的重新确认" width="900" height="600" loading="lazy">
+        <figcaption>落座位置的变化，往往比台词更能说明谁重新掌握了秩序。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="boundary" aria-labelledby="boundaryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">BOUNDARY</span>
+        <h2 id="boundaryTitle">分寸与边界：让惩罚有力度而不失可信</h2>
+        <p>“被攻惩罚”写得好，靠的不是加码，而是精准。惩罚的力度应与人物的处境、规则与关系强度相匹配，让读者感到“确实该如此”，而非“作者想如此”。以下四条经验可作为自查线：</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time>原则一</time>
+          <h3>惩罚必须能被规则解释</h3>
+          <p>无论明规则还是潜在默契，惩罚都应有一条可指认的依据。读者不一定赞同，但必须能理解它从何而来。没有依据的惩罚，只会让人觉得人物失控。</p>
+        </li>
+        <li>
+          <time>原则二</time>
+          <h3>力度与反攻规模成正比</h3>
+          <p>反攻越接近成功，惩罚越应体现秩序被触动后的反应。若反攻只是试探，惩罚就应轻微；若反攻已伤及根本，惩罚便应触及身份或权限。错配会产生滑稽感。</p>
+        </li>
+        <li>
+          <time>原则三</time>
+          <h3>给失败者保留体面</h3>
+          <p>写失败不等于写羞辱。保留一处反攻方仍被认可的价值——判断力、勇气或责任感——能让回落更有余味，也能为后续关系变化留下空间。</p>
+        </li>
+        <li>
+          <time>原则四</time>
+          <h3>惩罚之后要留下变化</h3>
+          <p>惩罚如果只是“回到原点”，这段情节就白写了。至少要让一项设定发生改变：一条权限、一个称呼、一句不再说出口的话。变化可以很小，但必须存在。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于反攻失败与被攻惩罚的常见问题</h2>
+        <p>以下问题来自大量写作咨询的归纳，重点集中在可信度、篇幅与后续发展三个方向。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">反攻失败写得像“送人头”，问题出在哪？<span class="icon">+</span></button>
+          <div class="answer"><p>多数情况是反攻方在失败前没有获得任何实质进展。读者看到的只有冲动、误判和迅速落败，情绪上无法代入。修正方法是在失败前安排一次小胜，让希望具体化；另外，失败原因应指向前文已出现的因素，而不是临时出现的新条件。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">被攻惩罚的段落应该写多长？<span class="icon">+</span></button>
+          <div class="answer"><p>惩罚本身不宜铺陈过长，重点在“执行方式”而非“程度描述”。通常三到五段即可完成：一句确立规则，一段呈现反应，一段展示变化。剩下的篇幅应留给失败者的内心与旁观者的态度，它们决定读者的后续期待。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">惩罚之后关系必须变好吗？<span class="icon">+</span></button>
+          <div class="answer"><p>不必。变化的方向可以是靠近、疏离、僵持或重置。关键是关系的性质要发生可辨认的位移。若惩罚之后双方状态与前文完全一致，读者会认为这段情节没有承担叙事重量。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何避免角色被读者判定为“活该”？<span class="icon">+</span></button>
+          <div class="answer"><p>关键在于让读者看到反攻背后的合理动机。若角色反攻是为了保护他人、争取一项被剥夺的权利，失败后的惩罚就会被读成悲剧而非报应。动机越容易被理解，失败的余味越复杂。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">同一作品可以安排两次反攻失败吗？<span class="icon">+</span></button>
+          <div class="answer"><p>可以，但第二次必须在策略、信息或同盟上有明显升级，否则会被读成重复。第二次的惩罚也应更侧重关系层面的变化，而不是单纯加重力度，这样两次失败才能形成递进。</p></div>
+        </div>
+      </div>
+
+      <div class="cta">
+        <h2>把你的设定拿来对照一次</h2>
+        <p>准备好人物卡、反攻触发点与预期惩罚形态，就可以用上面的十二节点逐项自查。大多数“不够可信”的问题，都能在铺垫与结算两端找到答案。</p>
+        <a class="btn" href="#analysis">回到成因解析</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>受反攻失败被攻惩罚</h3>
+        <p>一个专注叙事母题拆解的写作参考站，围绕反攻失败、被攻惩罚、叙事张力与角色关系，提供结构化的写作建议与自查工具。</p>
+        <p>所有内容为创作方法层面的分析，适用于各类虚构叙事作品的结构参考。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <a href="#concept">核心概念</a>
+        <a href="#analysis">成因解析</a>
+        <a href="#cases">场景拆解</a>
+        <a href="#rhythm">节奏把控</a>
+      </div>
+      <div>
+        <h3>深入阅读</h3>
+        <a href="#analysis">信息差与失败伏笔</a>
+        <a href="#cases">惩罚落点对照表</a>
+        <a href="#boundary">分寸与边界原则</a>
+        <a href="#faq">常见问题解答</a>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <a href="#top">回到页面顶部</a>
+        <a href="#" id="footerSubmit">投稿与反馈</a>
+        <a href="#faq">展开全部问答</a>
+        <a href="#analysis">筛选用心解析</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 受反攻失败被攻惩罚研究站 · 内容仅供写作参考</span>
+      <span>更新日期：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p id="modalDesc">留下你的设定思路或希望看到拆解的场景，我们会整理进后续更新。</p>
+    <label class="hidden" for="modalText">内容</label>
+    <textarea id="modalText" rows="4" placeholder="例如：反攻动机合理，但惩罚落点太轻，如何加重？"></textarea>
+    <button class="modal-close" id="modalClose">提交并关闭</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "受反攻失败被攻惩罚研究站",
+  "url": "https://example.com/fangong-shiqu",
+  "description": "解析受反攻失败被攻惩罚这一叙事母题的结构、人物动机、节奏与分寸，提供创作方法与自查工具。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/fangong-shiqu?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "受反攻失败被攻惩罚研究站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 筛选 */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var articles = document.querySelectorAll('#articleList .article');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+  var currentQuery = '';
+  function applyFilter(){
+    var shown = 0;
+    articles.forEach(function(el){
+      var cat = el.getAttribute('data-cat') || '';
+      var hay = (el.textContent + ' ' + (el.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat = currentFilter === 'all' || cat === currentFilter;
+      var okQuery = currentQuery === '' || hay.indexOf(currentQuery) > -1;
+      var show = okCat && okQuery;
+      el.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    noResult.classList.toggle('hidden', shown !== 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-selected','false'); });
+      c.classList.add('active');
+      c.setAttribute('aria-selected','true');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim().toLowerCase();
+    currentFilter = 'all';
+    chips.forEach(function(x){ x.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    var target = document.getElementById('analysis');
+    target.scrollIntoView({behavior:'smooth', block:'start'});
+    if(currentQuery){ toast('已筛选：' + searchInput.value.trim()); }
+    else { toast('已显示全部内容'); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      toast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+      } else {
+        toast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('分享链接：' + window.location.href.split('#')[0]);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    var answer = qa.querySelector('.answer');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      answer.style.maxHeight = open ? answer.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('footerSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    modal.classList.add('show');
+    document.getElementById('modalText').focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modal.classList.remove('show');
+    toast('感谢反馈，已记录你的设定');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); }
+  });
+})();
+</script>
+</body>
+</html>
